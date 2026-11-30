@@ -1,0 +1,37 @@
+# --- Build plans and agent execution state ---------------------------------
+# The plan that produced these skills, and any plan/progress/summary file an
+# agent could follow to rebuild or change them differently. Not part of the skills.
+/codemap/
+/FLOW.md
+BuildPlans/
+PLAN.agent.md
+PLAN.human.md
+PROGRESS.md
+EXECUTION-SUMMARY.md
+.agent-context.json
+
+# Local agent settings and memory (per machine, not shared)
+.claude/settings.local.json
+.claude/memory/
+
+# --- codemap output --------------------------------------------------------
+# Never commit a generated map (also inside test fixtures)
+.codemap/
+
+# --- Benchmark runs (keep the templates) -----------------------------------
+bench/codemap/results-*.csv
+!bench/codemap/results-template.csv
+bench/codemap/tasks-*.md
+
+# --- Python ----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- Editors / OS ----------------------------------------------------------
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

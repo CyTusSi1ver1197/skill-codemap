@@ -1,0 +1,21 @@
+services:
+  ordering-api:
+    build:
+      context: src/Services/Ordering/Ordering.Api
+      dockerfile: Dockerfile
+    environment:
+      - ConnectionStrings__Db=Server=db;Password=secret
+  basket-api:
+    build:
+      context: src/Services/Basket/Basket.Api
+    environment:
+      - ConnectionStrings__Db=Server=db;Password=secret
+  webmvc:
+    build: src/Web/WebMVC
+    environment:
+      - ConnectionStrings__Db=Server=db;Password=secret
+  webbff:
+    build:
+      context: src/ApiGateways/Web.Bff
+    environment:
+      - ConnectionStrings__Db=Server=db;Password=secret

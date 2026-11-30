@@ -1,0 +1,14 @@
+@model WebMVC.Models.OrdersViewModel
+@{
+    ViewData["Title"] = "Orders";
+}
+
+<h1>Orders</h1>
+<div id="orders-root"></div>
+<table>
+    <partial name="_OrderRow" />
+</table>
+
+@section Scripts {
+    <script src="~/dist/orders.js"></script>
+}

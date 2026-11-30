@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <PackageReference Include="Ocelot" Version="23.0.0" />
+  </ItemGroup>
+</Project>

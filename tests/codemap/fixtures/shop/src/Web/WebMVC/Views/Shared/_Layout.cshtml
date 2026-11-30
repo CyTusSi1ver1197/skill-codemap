@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>@ViewData["Title"] - Shop</title>
+    <link rel="stylesheet" href="~/dist/orders.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        @await Component.InvokeAsync("Cart")
+    </header>
+    <main>
+        @RenderBody()
+    </main>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>
